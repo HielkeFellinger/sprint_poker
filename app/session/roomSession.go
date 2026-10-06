@@ -3,14 +3,15 @@ package session
 import (
 	"context"
 	"fmt"
-	"github.com/gorilla/websocket"
-	"hielkefellinger.nl/sprint_poker/app/models"
-	"hielkefellinger.nl/sprint_poker/app/views/components"
 	"log"
 	"slices"
 	"sort"
 	"strings"
 	"time"
+
+	"github.com/gorilla/websocket"
+	"hielkefellinger.nl/sprint_poker/app/models"
+	"hielkefellinger.nl/sprint_poker/app/views/components"
 )
 
 type roomSessionState struct {

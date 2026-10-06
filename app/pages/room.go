@@ -1,15 +1,16 @@
 package pages
 
 import (
+	"html"
+	"log"
+	"net/http"
+
 	"github.com/gin-gonic/gin"
 	"golang.org/x/crypto/bcrypt"
 	"hielkefellinger.nl/sprint_poker/app/models"
 	"hielkefellinger.nl/sprint_poker/app/session"
 	"hielkefellinger.nl/sprint_poker/app/views"
 	"hielkefellinger.nl/sprint_poker/helpers"
-	"html"
-	"log"
-	"net/http"
 )
 
 func RoomCreate() gin.HandlerFunc {

@@ -1,9 +1,10 @@
 package pages
 
 import (
+	"net/http"
+
 	"github.com/gin-gonic/gin"
 	"hielkefellinger.nl/sprint_poker/app/views"
-	"net/http"
 )
 
 func Homepage() gin.HandlerFunc {

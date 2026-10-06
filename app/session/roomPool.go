@@ -2,9 +2,10 @@ package session
 
 import (
 	"errors"
+	"log"
+
 	"hielkefellinger.nl/sprint_poker/app/models"
 	"hielkefellinger.nl/sprint_poker/helpers"
-	"log"
 )
 
 var runningRoomPool = newRoomPool()
